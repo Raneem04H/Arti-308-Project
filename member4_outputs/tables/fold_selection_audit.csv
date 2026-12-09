@@ -1,0 +1,61 @@
+Scenario,k,Fold,Rows used by selector,Validation rows seen,Test rows seen,Top-ranked feature,Selected (k <= 4)
+With G1 and G2,32,1,415,0,0,G2,-
+With G1 and G2,32,2,415,0,0,G2,-
+With G1 and G2,32,3,415,0,0,G2,-
+With G1 and G2,32,4,415,0,0,G1,-
+With G1 and G2,32,5,416,0,0,G2,-
+With G1 and G2,16,1,415,0,0,G2,-
+With G1 and G2,16,2,415,0,0,G2,-
+With G1 and G2,16,3,415,0,0,G2,-
+With G1 and G2,16,4,415,0,0,G1,-
+With G1 and G2,16,5,416,0,0,G2,-
+With G1 and G2,8,1,415,0,0,G2,-
+With G1 and G2,8,2,415,0,0,G2,-
+With G1 and G2,8,3,415,0,0,G2,-
+With G1 and G2,8,4,415,0,0,G1,-
+With G1 and G2,8,5,416,0,0,G2,-
+With G1 and G2,4,1,415,0,0,G2,"failures, higher, G1, G2"
+With G1 and G2,4,2,415,0,0,G2,"failures, higher, G1, G2"
+With G1 and G2,4,3,415,0,0,G2,"failures, higher, G1, G2"
+With G1 and G2,4,4,415,0,0,G1,"school, failures, G1, G2"
+With G1 and G2,4,5,416,0,0,G2,"failures, higher, G1, G2"
+With G1 and G2,2,1,415,0,0,G2,"G1, G2"
+With G1 and G2,2,2,415,0,0,G2,"G1, G2"
+With G1 and G2,2,3,415,0,0,G2,"G1, G2"
+With G1 and G2,2,4,415,0,0,G1,"G1, G2"
+With G1 and G2,2,5,416,0,0,G2,"G1, G2"
+With G1 and G2,1,1,415,0,0,G2,G2
+With G1 and G2,1,2,415,0,0,G2,G2
+With G1 and G2,1,3,415,0,0,G2,G2
+With G1 and G2,1,4,415,0,0,G1,G1
+With G1 and G2,1,5,416,0,0,G2,G2
+Without G1 and G2,30,1,415,0,0,higher,-
+Without G1 and G2,30,2,415,0,0,failures,-
+Without G1 and G2,30,3,415,0,0,failures,-
+Without G1 and G2,30,4,415,0,0,failures,-
+Without G1 and G2,30,5,416,0,0,failures,-
+Without G1 and G2,15,1,415,0,0,higher,-
+Without G1 and G2,15,2,415,0,0,failures,-
+Without G1 and G2,15,3,415,0,0,failures,-
+Without G1 and G2,15,4,415,0,0,failures,-
+Without G1 and G2,15,5,416,0,0,failures,-
+Without G1 and G2,8,1,415,0,0,higher,-
+Without G1 and G2,8,2,415,0,0,failures,-
+Without G1 and G2,8,3,415,0,0,failures,-
+Without G1 and G2,8,4,415,0,0,failures,-
+Without G1 and G2,8,5,416,0,0,failures,-
+Without G1 and G2,4,1,415,0,0,higher,"school, Medu, failures, higher"
+Without G1 and G2,4,2,415,0,0,failures,"school, Mjob, failures, higher"
+Without G1 and G2,4,3,415,0,0,failures,"school, Medu, failures, higher"
+Without G1 and G2,4,4,415,0,0,failures,"school, reason, failures, higher"
+Without G1 and G2,4,5,416,0,0,failures,"school, Medu, failures, higher"
+Without G1 and G2,2,1,415,0,0,higher,"failures, higher"
+Without G1 and G2,2,2,415,0,0,failures,"failures, higher"
+Without G1 and G2,2,3,415,0,0,failures,"failures, higher"
+Without G1 and G2,2,4,415,0,0,failures,"school, failures"
+Without G1 and G2,2,5,416,0,0,failures,"failures, higher"
+Without G1 and G2,1,1,415,0,0,higher,higher
+Without G1 and G2,1,2,415,0,0,failures,failures
+Without G1 and G2,1,3,415,0,0,failures,failures
+Without G1 and G2,1,4,415,0,0,failures,failures
+Without G1 and G2,1,5,416,0,0,failures,failures

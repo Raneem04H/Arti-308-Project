@@ -1,0 +1,211 @@
+{
+  "selection_rule": "highest mean 5-fold CV failure F1; exact ties -> fewer features",
+  "ranking_method": "correlation",
+  "ranking_method_description": "|point-biserial r| for numerical, Cramer's V for categorical",
+  "cv": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "scenarios": {
+    "with_G1_G2": {
+      "label": "With G1 and G2",
+      "V": 32,
+      "subset_sizes": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "full_training_ranking": [
+        "G2",
+        "G1",
+        "failures",
+        "higher",
+        "school",
+        "Medu",
+        "reason",
+        "Mjob",
+        "studytime",
+        "Fedu",
+        "Dalc",
+        "freetime",
+        "age",
+        "Walc",
+        "address",
+        "guardian",
+        "goout",
+        "absences",
+        "Fjob",
+        "internet",
+        "romantic",
+        "sex",
+        "schoolsup",
+        "traveltime",
+        "paid",
+        "famsup",
+        "famrel",
+        "famsize",
+        "activities",
+        "health",
+        "nursery",
+        "Pstatus"
+      ],
+      "models": {
+        "KNN": {
+          "k": 1,
+          "selected_features": [
+            "G2"
+          ],
+          "member3_hyperparameters": {
+            "n_neighbors": 3,
+            "weights": "distance",
+            "metric": "euclidean"
+          },
+          "cv_failure_f1": 0.749338
+        },
+        "Decision Tree": {
+          "k": 2,
+          "selected_features": [
+            "G2",
+            "G1"
+          ],
+          "member3_hyperparameters": {
+            "max_depth": null,
+            "criterion": "gini",
+            "min_samples_split": 2
+          },
+          "cv_failure_f1": 0.77327
+        },
+        "Random Forest": {
+          "k": 16,
+          "selected_features": [
+            "G2",
+            "G1",
+            "failures",
+            "higher",
+            "school",
+            "Medu",
+            "reason",
+            "Mjob",
+            "studytime",
+            "Fedu",
+            "Dalc",
+            "freetime",
+            "age",
+            "Walc",
+            "address",
+            "guardian"
+          ],
+          "member3_hyperparameters": {
+            "n_estimators": 50,
+            "max_depth": null,
+            "min_samples_split": 2
+          },
+          "cv_failure_f1": 0.783324
+        }
+      }
+    },
+    "without_G1_G2": {
+      "label": "Without G1 and G2",
+      "V": 30,
+      "subset_sizes": [
+        30,
+        15,
+        8,
+        4,
+        2,
+        1
+      ],
+      "full_training_ranking": [
+        "failures",
+        "higher",
+        "school",
+        "Medu",
+        "reason",
+        "Mjob",
+        "studytime",
+        "Fedu",
+        "Dalc",
+        "freetime",
+        "age",
+        "Walc",
+        "address",
+        "guardian",
+        "goout",
+        "absences",
+        "Fjob",
+        "internet",
+        "romantic",
+        "sex",
+        "schoolsup",
+        "traveltime",
+        "paid",
+        "famsup",
+        "famrel",
+        "famsize",
+        "activities",
+        "health",
+        "nursery",
+        "Pstatus"
+      ],
+      "models": {
+        "KNN": {
+          "k": 1,
+          "selected_features": [
+            "failures"
+          ],
+          "member3_hyperparameters": {
+            "n_neighbors": 3,
+            "weights": "distance",
+            "metric": "manhattan"
+          },
+          "cv_failure_f1": 0.396295
+        },
+        "Decision Tree": {
+          "k": 4,
+          "selected_features": [
+            "failures",
+            "higher",
+            "school",
+            "Medu"
+          ],
+          "member3_hyperparameters": {
+            "max_depth": 3,
+            "criterion": "gini",
+            "min_samples_split": 2
+          },
+          "cv_failure_f1": 0.536229
+        },
+        "Random Forest": {
+          "k": 15,
+          "selected_features": [
+            "failures",
+            "higher",
+            "school",
+            "Medu",
+            "reason",
+            "Mjob",
+            "studytime",
+            "Fedu",
+            "Dalc",
+            "freetime",
+            "age",
+            "Walc",
+            "address",
+            "guardian",
+            "goout"
+          ],
+          "member3_hyperparameters": {
+            "n_estimators": 50,
+            "max_depth": null,
+            "min_samples_split": 2
+          },
+          "cv_failure_f1": 0.459482
+        }
+      }
+    }
+  }
+}
