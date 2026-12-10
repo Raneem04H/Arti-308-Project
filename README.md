@@ -1,14 +1,62 @@
-# Arti-308-Project
+# ARTI 308 Project
 
+## Project Overview
+This project focuses on a machine learning workflow, including data preprocessing, model training, feature selection, and final model evaluation.
 
-# Member 3 training and tuning
+## Project Structure
 
-The notebook and both inputs are bundled together. Unzip the package and open `02_Model_Training_and_Tuning.ipynb` in Jupyter or VS Code. From that folder, select **Restart Kernel and Run All**. The notebook runs `Data_Preprocessing.ipynb` to obtain the shared split and preprocessing.
+- `data/` – Dataset used in the project.
+- `figures/` – Figures and experimental results.
+- `member4_outputs/` – Feature selection and final evaluation outputs.
+- `Tests/` – Unit tests.
+- `01_Data_Preprocessing.ipynb` – Data preprocessing.
+- `02_Model_Training_and_Tuning.ipynb` – Model training and hyperparameter tuning.
+- `03_Feature_Selection.ipynb` – Feature selection.
+- `04_Final_Evaluation.ipynb` – Final model evaluation.
+- `member4_feature_selection.py` – Feature selection functions.
+- `requirements.txt` – Project dependencies.
 
-The report documents the tested Python and package versions. The notebook also needs IPython and seaborn to run Member 2's preprocessing. If setting up a fresh Python 3.12 environment, install the tested scientific packages with:
+## Dataset
+The project uses the `student-por.csv` dataset.
 
-```text
-python -m pip install jupyter numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0 matplotlib==3.10.8 seaborn==0.13.2
+## Machine Learning Models
+- K-Nearest Neighbors (KNN)
+- Decision Tree
+- Random Forest
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Raneem04H/Arti-308-Project.git
+cd Arti-308-Project
 ```
 
-The Markdown report contains Sections 5.2–5.4 and 6.0, plus the two-scenario comparison. The figures folder includes the methodology flowchart, tuning plots, selected parameters, and cross-validation result tables. The 130 test records are reserved for Member 4.
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Running the Project
+
+Run the notebooks in the following order:
+
+1. `01_Data_Preprocessing.ipynb`
+2. `02_Model_Training_and_Tuning.ipynb`
+3. `03_Feature_Selection.ipynb`
+4. `04_Final_Evaluation.ipynb`
+
+## Testing
+
+Run the unit tests:
+
+```bash
+python -m unittest discover -s Tests
+```
+
+## Notes
+- Keep the project folder structure unchanged.
+- Run the notebooks in the specified order.
+- The test dataset is reserved for final model evaluation.
